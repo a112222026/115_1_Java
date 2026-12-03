@@ -1,3 +1,5 @@
+package Homework;
+
 // 類別：Rover（探測車，第 7 週版本）
 // 意義：一台火星探測車，保存目前的能源、樣本與成功行動次數，並集中管理行動規則。
 // 作用：第 7 週新增三個 protected 輔助方法（spendEnergy、addSamples、countAction），

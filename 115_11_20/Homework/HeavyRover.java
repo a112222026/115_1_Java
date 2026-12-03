@@ -1,3 +1,5 @@
+package Homework;
+
 // 類別：HeavyRover（重型探測車，第 7 週版本）
 // 意義：一種探測車（is-a Rover），所以用 extends Rover 繼承探索、掃描、充電與全部狀態。
 // 作用：在 Rover 的基礎上新增「鑽探」能力；本週只新增方法，不覆寫任何既有方法。
