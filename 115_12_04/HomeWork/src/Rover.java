@@ -21,8 +21,6 @@ public class Rover {
 
     // getEnergy：回傳目前能源。
     public int getEnergy() { return energy; }
-    // getSamples：回傳目前樣本數。
-    public int getSamples() { return samples; }
     // getActionCount：回傳成功行動次數。
     public int getActionCount() { return actionCount; }
     // isSuccess：樣本數是否已達 5 份（任務成功的條件）。
