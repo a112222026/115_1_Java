@@ -4,7 +4,7 @@
 // 建構契約保持 energy 0..20、samples >= 0，不自動修正契約外參數。
 // TODO 2：完成 StandardRover 的覆寫後，將 Rover 與產量方法改為抽象。
 // TODO 3b：宣告實作 SampleSource，讓編譯器檢查既有樣本讀取方法。
-public class Rover {
+public abstract class Rover implements SampleSource {
     // energy：目前能源格數（0～20）。
     private int energy;
     // samples：目前已收集的樣本數，達到 5 份就算任務成功。
